@@ -1,0 +1,94 @@
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .registration-container {
+            background: #ffffff;
+            width: 380px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cdd3d8;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        input:focus {
+            border-color: #4c8bf5;
+            outline: none;
+        }
+
+        .error {
+            color: #d93025;
+            font-size: 13px;
+            margin-top: -8px;
+            margin-bottom: 10px;
+        }
+
+        .success {
+            background: #e6f4ea;
+            color: #1e7b34;
+            border: 1px solid #b5e0c7;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        button {
+            width: 100%;
+            background: #4c8bf5;
+            color: white;
+            font-size: 16px;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: #3a73d3;
+        }
+
+        .password-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .password-wrapper input {
+            flex: 1;
+        }
+
+        .password-wrapper .toggle {
+            position: absolute;
+            right: 12px;
+            cursor: pointer;
+            font-size: 13px;
+            color: #4c8bf5;
+            font-weight: 600;
+            user-select: none;
+        }
